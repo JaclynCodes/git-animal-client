@@ -42,7 +42,7 @@
     "lottie-react": "^2.4.0",
     "lucide-react": "^0.408.0",
     "mixpanel-browser": "^2.55.1",
-    "next": "14.2.3",
+    "next": "15.5.10",
     "next-auth": "^4.24.7",
     "next-intl": "^3.5.0",
     "next-pwa": "^5.6.0",
