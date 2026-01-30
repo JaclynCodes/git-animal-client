@@ -13,7 +13,7 @@
     "@types/react": "*",
     "@types/react-dom": "^18.2.19",
     "@typescript-eslint/parser": "^7.16.1",
-    "eslint": "^8.57.0",
+    "eslint": "^9.26.0",
     "react": "*",
     "typescript": "*"
   }
