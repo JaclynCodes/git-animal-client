@@ -6,7 +6,7 @@
     "@gitanimals/exception": "workspace:*",
     "@gitanimals/eslint-config": "workspace:*",
     "@gitanimals/typescript-config": "workspace:*",
-    "axios": "^1.6.8",
+    "axios": "^1.13.5",
     "typescript": "*",
     "zod": "^3.23.8"
   }
